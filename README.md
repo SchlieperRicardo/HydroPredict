@@ -1,7 +1,7 @@
  HydroPredict
 Sistema Inteligente de Irrigação Preditiva com IA Híbrida (GA + MLP)
-<p align="center"> <img src="./assets/logo.png" width="300" alt="Logo HydroPredict"> </p>
-📖 Sobre o Projeto
+<p align="center"> <img width="1024" height="1024" alt="Logo 1" src="https://github.com/user-attachments/assets/a1e3fb3f-3d53-494b-a2b0-a81465224ad2" />
+
 
 O HydroPredict é um Sistema Inteligente de Suporte à Decisão (SISD) desenvolvido para otimizar o manejo da irrigação em culturas de soja, milho e algodão.
 
